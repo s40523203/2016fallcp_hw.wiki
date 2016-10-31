@@ -7,7 +7,7 @@
 * 使用近端程式修改 (start.dat)
 # Week 6
 
-leo editor:
+* leo editor:
 * ctrl+u
 * ctrl+l
 * ctrl+i插入
