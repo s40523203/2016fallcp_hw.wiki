@@ -2,12 +2,15 @@
 
 自學能力+程式能力+想像力=創造力
 # Week4
+
 * 修改Proxy (proxy.mde.tw:3128)
 * 使用近端程式修改 (start.dat)
 # Week 6
+
 leo editor:
 ctrl+u,ctrl+l,ctrl+i插入,ctrl+r,ctrl+d
 # Week 7
+
 * 變數法：開頭一定要是底線或英文
 * '''或#是程式註解
 * append是附加上之義
