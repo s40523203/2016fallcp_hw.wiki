@@ -30,9 +30,9 @@
 
 * leo editor:
  利用程式語言方法做資料的編輯
-*python:
+* python:
  以擁有從屬關係之樹狀圖架構呈現，有1.紀錄 2.編排 3.關鍵字搜尋分類等功能
-*web blog
+* web blog
  利用pelican 將markdown轉成html
-*new headline:
+* new headline:
  節點指令(@edit hello.py)將內文資料存成這個檔案
