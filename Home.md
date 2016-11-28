@@ -38,6 +38,6 @@
  節點指令(@edit hello.py)將內文資料存成這個檔案
 # Week 11
 
-* python def
+* python def 定義函式
 * python for everybody.pdf
 
